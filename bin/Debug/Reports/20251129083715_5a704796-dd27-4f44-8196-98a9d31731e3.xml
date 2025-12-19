@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DiseaseDescriptionForm>
+  <GeneratedAt>29/11/2025 08:37:15 ص</GeneratedAt>
+  <PatientName>mohamed Rosdi</PatientName>
+  <PatientID>123</PatientID>
+  <Diagnosis>يعاني من امراض مزمنه</Diagnosis>
+  <Cause>sensitve</Cause>
+  <Hospital></Hospital>
+  <Doctor>abd allah</Doctor>
+</DiseaseDescriptionForm>

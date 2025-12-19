@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Users>
+  <User>
+    <Username>admin</Username>
+    <Password>123456</Password>
+    <Role>admin</Role>
+  </User>
+  <User>
+    <Username>doctor</Username>
+    <Password>1234567</Password>
+    <Role>doctor</Role>
+  </User>
+</Users>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DiseaseDescriptionForm>
+  <GeneratedAt>23/11/2025 02:50:32 ص</GeneratedAt>
+  <PatientName></PatientName>
+  <PatientID></PatientID>
+  <Diagnosis></Diagnosis>
+  <Cause></Cause>
+  <Hospital></Hospital>
+  <Doctor></Doctor>
+</DiseaseDescriptionForm>

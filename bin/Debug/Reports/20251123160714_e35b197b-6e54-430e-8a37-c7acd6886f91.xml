@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DeathReportForm>
+  <GeneratedAt>23/11/2025 04:07:14 م</GeneratedAt>
+  <PatientName></PatientName>
+  <PatientID></PatientID>
+  <DateOfDeath></DateOfDeath>
+  <Cause></Cause>
+  <Hospital></Hospital>
+  <Doctor></Doctor>
+</DeathReportForm>

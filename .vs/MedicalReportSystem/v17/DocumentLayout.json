@@ -1,0 +1,358 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\deathreportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:deathreportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|c:\\users\\ahmed al-tyar\\desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\medicalreportsystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\deathreportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:deathreportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\diseasedescriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:diseasedescriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\diseasedescriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:diseasedescriptionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\viewreport2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:viewreport2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\viewreport2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:viewreport2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\icureportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:icureportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\viewreportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:viewreportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\storuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:storuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\xmlstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:xmlstorage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\icureportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:icureportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\travelcriticalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:travelcriticalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\travelcriticalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:travelcriticalform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{447BB972-F5F9-4B7A-A52A-6BE466B74739}|MedicalReportSystem.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeathReportForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\DeathReportForm.cs",
+              "RelativeDocumentMoniker": "DeathReportForm.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\DeathReportForm.cs",
+              "RelativeToolTip": "DeathReportForm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:35:02.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\MainForm.cs [Design]",
+              "RelativeToolTip": "MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:18:26.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAIAzwHkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:18:31.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:09:24.622Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\Form1.cs*",
+              "RelativeToolTip": "Form1.cs*",
+              "ViewState": "AgIAAFkAAACAaGZmZmYCwG8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:12:03.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\Login.cs",
+              "RelativeDocumentMoniker": "Login.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\Login.cs [Design]",
+              "RelativeToolTip": "Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:16:05.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DiseaseDescriptionForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\DiseaseDescriptionForm.cs",
+              "RelativeDocumentMoniker": "DiseaseDescriptionForm.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\DiseaseDescriptionForm.cs [Design]",
+              "RelativeToolTip": "DiseaseDescriptionForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:50:54.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DiseaseDescriptionForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\DiseaseDescriptionForm.cs",
+              "RelativeDocumentMoniker": "DiseaseDescriptionForm.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\DiseaseDescriptionForm.cs",
+              "RelativeToolTip": "DiseaseDescriptionForm.cs",
+              "ViewState": "AgIAACcAAAAA05mZmZkLwEEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:50:57.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeathReportForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\DeathReportForm.cs",
+              "RelativeDocumentMoniker": "DeathReportForm.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\DeathReportForm.cs [Design]",
+              "RelativeToolTip": "DeathReportForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:35:00.031Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "db.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\db.cs",
+              "RelativeDocumentMoniker": "db.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\db.cs",
+              "RelativeToolTip": "db.cs",
+              "ViewState": "AgIAAAAAAAAAMzMzMzMLwBAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:39:40.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "viewreport2.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\viewreport2.cs",
+              "RelativeDocumentMoniker": "viewreport2.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\viewreport2.cs",
+              "RelativeToolTip": "viewreport2.cs",
+              "ViewState": "AgIAAB0AAADAnpmZmRk8wCQAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:04:51.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "viewreport2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\viewreport2.cs",
+              "RelativeDocumentMoniker": "viewreport2.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\viewreport2.cs [Design]",
+              "RelativeToolTip": "viewreport2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:12:59.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "XmlStorage.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\XmlStorage.cs",
+              "RelativeDocumentMoniker": "XmlStorage.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\XmlStorage.cs",
+              "RelativeToolTip": "XmlStorage.cs",
+              "ViewState": "AgIAAAUAAABAOzMzMzMrwBIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:08:52.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ViewReportForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\ViewReportForm.cs",
+              "RelativeDocumentMoniker": "ViewReportForm.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\ViewReportForm.cs [Design]",
+              "RelativeToolTip": "ViewReportForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:18:13.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "storuser.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\storuser.cs",
+              "RelativeDocumentMoniker": "storuser.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\storuser.cs",
+              "RelativeToolTip": "storuser.cs",
+              "ViewState": "AgIAABAAAACAPTMzM7MQwCYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:19:06.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ICUReportForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\ICUReportForm.cs",
+              "RelativeDocumentMoniker": "ICUReportForm.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\ICUReportForm.cs [Design]",
+              "RelativeToolTip": "ICUReportForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T08:59:49.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\Login.cs",
+              "RelativeDocumentMoniker": "Login.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\Login.cs",
+              "RelativeToolTip": "Login.cs",
+              "ViewState": "AgIAAAUAAACAzczMzMwnwCwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:16:11.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ICUReportForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\ICUReportForm.cs",
+              "RelativeDocumentMoniker": "ICUReportForm.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\ICUReportForm.cs",
+              "RelativeToolTip": "ICUReportForm.cs",
+              "ViewState": "AgIAAAMAAACgOTMzMzMLwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:51:05.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TravelCriticalForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\TravelCriticalForm.cs",
+              "RelativeDocumentMoniker": "TravelCriticalForm.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\TravelCriticalForm.cs [Design]",
+              "RelativeToolTip": "TravelCriticalForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:40:04.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TravelCriticalForm.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\TravelCriticalForm.cs",
+              "RelativeDocumentMoniker": "TravelCriticalForm.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\TravelCriticalForm.cs",
+              "RelativeToolTip": "TravelCriticalForm.cs",
+              "ViewState": "AgIAAAoAAACAm5mZmZkpwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T08:40:06.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Ahmed Al-Tyar\\Desktop\\\u0645\u0634\u0631\u0648\u0639 \u0639\u0628\u062F \u0627\u0644\u0633\u0644\u0627\u0645 c#\\MedicalReportSystem\\Form1.Designer.cs*",
+              "RelativeToolTip": "Form1.Designer.cs*",
+              "ViewState": "AgIAAJcAAAAAEs3MzMzsv5IAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T07:40:08.906Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

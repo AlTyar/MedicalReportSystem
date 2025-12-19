@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TravelCriticalForm>
+  <GeneratedAt>23/11/2025 07:07:02 م</GeneratedAt>
+  <PatientName>حكيم</PatientName>
+  <PatientID></PatientID>
+  <Reason>تشيخيص سبب السفر</Reason>
+  <Cause>لبي</Cause>
+  <Hospital></Hospital>
+  <Doctor>ضصث</Doctor>
+</TravelCriticalForm>
